@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>فوج دوحة المبرات</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Tahoma", sans-serif;
+      color: #333;
+      background: #fff;
+      text-align: center;
+      line-height: 1.6;
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      min-height: 100vh;
+      padding: 20px;
+      color: white;
+    }
+
+    /* Background blur */
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: url(pic5.jpg.jpeg) no-repeat center center/cover;
+      filter: blur(4px) brightness(70%);
+      z-index: -1;
+    }
+
+    /* Logo + text */
+    .logo-box img {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      border: 3px solid #d4af37;
+      margin-bottom: 10px;
+      background: white;
+      padding: 5px;
+    }
+
+    .logo-box h3 {
+      margin: 0 0 20px 0;
+      font-size: 16px;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+    }
+
+    .hero h1 {
+      font-size: 32px;
+      color: #d4af37;
+      margin-bottom: 15px;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+    }
+
+    .hero p {
+      font-size: 18px;
+      background: rgba(85,107,47,0.8);
+      padding: 15px 25px;
+      border-radius: 15px;
+      max-width: 90%;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin: 10px;
+      padding: 12px 25px;
+      font-size: 16px;
+      color: white;
+      background: #d4af37;
+      border-radius: 12px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    
+
+    .btn:hover {
+      background: #4d550a;
+      color: white;
+    }
+
+    /* Responsive text */
+    @media only screen and (max-width: 600px) {
+      .hero h1 { font-size: 24px; }
+      .hero p { font-size: 16px; padding: 12px 20px; }
+      .btn { font-size: 14px; padding: 10px 20px; }
+    }
+
+ footer {
+      text-align: center;
+      background: #556b2f;
+      color: white;
+      padding: 15px;
+      margin-top: 30px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <div class="logo-box">
+      <img src="LOGO,jpg.png" alt="شعار الكشافة">
+      <h3>جمعية كشافة المبرات – مفوضية بيروت وجبل لبنان</h3>
+    </div>
+
+    <h1>مرحبا بكم في فوج دوحة المبرات (ثانوية الأبرار)</h1>
+    <p>
+      انتظرونا كل يوم جمعة من الساعة ٢:٣٠ حتى الساعة ٤:٠٠  
+      بمعدل ثلاث أنشطة داخلية ونشاط خارجي في نهاية الشهر 
+    </p>
+
+    <div>
+      <a class="btn" href="gallery.html">📸 اضغط هنا للتعرف على لمحة من أنشطتنا</a>
+      <a class="btn" href="https://forms.gle/fwXJGEab7oWKJqEA7" target="_blank">📝 للتسجيل في الكشاف اضغط هنا</a>
+    </div>
+  </section>
+
+ <!-- Footer -->
+  <footer>
+    للاستفسار والتّواصل: 78863532
+  </footer>
+
+</body>
+</html>

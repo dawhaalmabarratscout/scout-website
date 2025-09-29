@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>فوج دوحة المبرات</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Cairo", "Tahoma", sans-serif;
+      background: linear-gradient(135deg, #fdfcfb, #e2d1c3);
+      color: #333;
+    }
+
+    /* Navbar */
+    nav {
+      background: #556b2f;
+      padding: 12px 20px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-size: 16px;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #d4af37;
+    }
+
+    /* Hero Section */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 30px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: url(pic5.jpg.jpeg) no-repeat center/cover;
+      filter: brightness(60%) blur(3px);
+      z-index: -1;
+    }
+
+    .logo-box img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      border: 4px solid #d4af37;
+      margin-bottom: 10px;
+      background: white;
+      padding: 6px;
+      animation: float 4s ease-in-out infinite;
+    }
+
+    .logo-box h3 {
+      margin: 0 0 15px;
+      color: #fff;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+      font-size: 18px;
+    }
+
+    .hero h1 {
+      font-size: 34px;
+      color: #d4af37;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+      margin-bottom: 15px;
+      animation: fadeInDown 1s ease;
+    }
+
+    .hero p {
+      font-size: 18px;
+      background: rgba(85,107,47,0.8);
+      color: #fff;
+      padding: 15px 25px;
+      border-radius: 12px;
+      max-width: 90%;
+      margin-bottom: 20px;
+      animation: fadeInUp 1.2s ease;
+    }
+
+    .btn {
+      display: inline-block;
+      margin: 8px;
+      padding: 12px 25px;
+      font-size: 16px;
+      color: #fff;
+      background: linear-gradient(135deg, #d4af37, #8b7500);
+      border-radius: 30px;
+      text-decoration: none;
+      transition: 0.3s;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+    .btn:hover {
+      transform: translateY(-3px);
+      background: linear-gradient(135deg, #8b7500, #d4af37);
+    }
+
+    footer {
+      text-align: center;
+      background: #556b2f;
+      color: white;
+      padding: 20px;
+      margin-top: 30px;
+    }
+    footer .social a {
+      margin: 0 10px;
+      color: #d4af37;
+      font-size: 20px;
+      text-decoration: none;
+    }
+    footer .social a:hover {
+      color: white;
+    }
+
+    /* Animations */
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media(max-width:600px){
+      .hero h1 { font-size: 24px; }
+      .hero p { font-size: 15px; padding: 10px 15px; }
+      .btn { font-size: 14px; padding: 10px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+ 
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="logo-box">
+      <img src="LOGO,jpg.png" alt="شعار الكشافة">
+      <h3>جمعية كشافة المبرات – مفوضية بيروت وجبل لبنان</h3>
+      <br> 
+      
+    </div>
+
+    <h1>مرحبا بكم في فوج دوحة المبرات (ثانوية الأبرار)</h1>
+    <p>
+      انتظرونا كل يوم جمعة من الساعة ٢:٣٠ حتى الساعة ٤:٠٠  
+      بمعدل ثلاث أنشطة داخلية ونشاط خارجي في نهاية الشهر.
+    </p>
+
+    <div>
+      <a class="btn" href="gallery.html">📸 اضغط هنا للتعرف على لمحة من أنشطتنا</a>
+       <a class="btn" href="gallery2.html"> اضغط هنا للتعرف على الكشاف</a>
+       <a class="btn" href="https://forms.gle/fwXJGEab7oWKJqEA7" target="_blank">📝 اضغط هنا للتسجيل والانضمام الينا</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    للاستفسار والتّواصل: 78863532
+  
+  </footer>
+
+</body>
+</html>
